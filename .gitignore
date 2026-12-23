@@ -1,0 +1,6 @@
+cong_cu/_tmp/
+cong_cu/*.pkl
+cong_cu/kho/*.pkl
+__pycache__/
+~$*
+nhat_ky_day_len.txt
